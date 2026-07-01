@@ -1,0 +1,17 @@
+module.exports=[
+"#Tollywood",
+"#Hyderabad",
+"#Vizag",
+"#AndhraPradesh",
+"#Telangana",
+"#MaheshBabu",
+"#Prabhas",
+"#AlluArjun",
+"#NTR",
+"#RamCharan",
+"#Pushpa2",
+"#RRR",
+"#Devara",
+"#OG",
+"#TeluguMemes"
+];
